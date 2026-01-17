@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <!-- swiper paketinin cdn linki -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/accordion-js@3.4.1/dist/accordion.min.css" />
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <link rel="icon" href="./assets/images/icon.svg">
+    <title>Artificial Intelligence</title>
+</head>
+
+<body>
+ 
+      <!-- Mobile menu start -->
+      <div class="mobile-menu d-flex d-md-none">
+        <i class="fa-solid fa-xmark text-white"></i>
+        <nav class="mobile-nav-links d-flex flex-column align-items-center gap-4">
+          <a href="#" class="open-sans">Home</a>
+          <a href="#" class="open-sans">About</a>
+          <a href="#" class="open-sans">Services</a>
+          <a href="#" class="open-sans">Blog</a>
+          <a href="#" class="open-sans">Contact</a>
+          <button class="mobile-menu-button open-sans text-white">
+            Sign In
+          </button>
+        </nav>
+      </div>
+
+    <header>
+        
+        <nav class="navbar ">
+            <div class="sol d-flex align-items-center gap-5">
+                <div class="header d-flex justify-content-between align-items-center py-3">
+                    <img src="assets/images/img.svg" alt="Logo" />
+                </div>
+                <!-- Bootstrap Mobile-FIRST APPROACH  -->
+                <ul class="nav-links d-none d-md-flex gap-4">
+                    <li><a href="#" class="text-white">Home</a></li>
+                    <li><a href="#" class="text-white">About</a></li>
+                    <li><a href="#" class="text-white">Services</a></li>
+                    <li><a href="#" class="text-white">Blog</a></li>
+                    <li><a href="#" class="text-white">Contact</a></li>
+                </ul>
+            </div>
+       
+
+            <div class="nav-right">
+                <button class="btn-signin">Sign In</button>
+            </div>
+            <i class="fa-solid fa-bars text-white d-md-none "></i>
+        </nav>
+    
+    </header>
+
+
+    <section class="introduction">
+        <div class="container">
+            <div data-aos="zoom-in" data-aos-delay="500" class="intro-left">
+                <h6 class="text text-uppercase">Next genaretion platform</h6>
+                <h1 class="text-bold">Artificial intelligence <br>& Cyber security</h1>
+                <p class="text">Lorem ipsum is placeholder text commonly used in the graphic, print, and
+                    publishing industries for previewing layouts and visual mockups.</p>
+                <div class="buttons">
+                    <button>Get Started</button>
+                    <button>Watch Video</button>
+                </div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="500" class="intro-right">
+                <img src="./assets/images/rocket.svg" alt="Artificial intelligence rocker ia">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div
+          class="swiper brends-logos border-none py-3 px-3 d-flex justify-content-center align-items-center"
+        >
+          <div class="swiper-wrapper border-none">
+            <div class="swiper-slide d-flex justify-content-center">
+              <img src="./assets/images/logo1.svg" alt="Lorem Ipsum" />
+            </div>
+            <div class="swiper-slide d-flex justify-content-center">
+              <img src="./assets/images/logo1.svg" alt="Lorem Ipsum" />
+            </div>
+            <div class="swiper-slide d-flex justify-content-center">
+              <img src="./assets/images/logo3.svg" alt="Lorem Ipsum" />
+            </div>
+            <div class="swiper-slide d-flex justify-content-center">
+              <img src="./assets/images/logo4.svg" alt="Lorem Ipsum" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+     
+    <section class="learnmore py-3 py-md-5">
+
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-12 col-md-6">
+                    <div data-aos="fade-up-left" data-aos-delay="600" class="learnmore-left">
+                        <img src="./assets/images/brain.svg" alt="IA" class="w-100">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div data-aos="fade-left" data-aos-delay="500" class="learnmore-right">
+                        <h1 class="text-white">Apply AI, Deep Learning <br>and Data Sciece to solve</h1>
+                        <p class="text-white">Lorem ipsum is placeholder text commonly used in the graphic, print, and
+                            publishing industries for previewing layouts and visual mockups.</p>
+                        <button class="text-white">Learn More</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="awards-section swiper mukafatlarSwiper">
+        <div class="awards swiper-wrapper">
+
+            <div class="award text-white swiper-slide">
+                <img src="./assets/images/awards-section/award1.svg" alt="award1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award2.svg" alt="award1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Expert Prespective Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award3.svg" alt="award1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Business Prespective Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award4.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Value for Results in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award5.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Global Experience in Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+            <div class="award text-white swiper-slide">
+                <img src="./assets/images/awards-section/award1.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award2.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award3.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award4.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+
+            <div class="award text-white  swiper-slide">
+                <img src="./assets/images/awards-section/award5.svg" alt="avard1" class="d-block mx-auto my-4">
+                <h4 class="text-thin text-center">Naxly as the Winners in Global Agency Awards</h4>
+                <article class="text-center">Lorem ipsum is placeholder text commonly used in print, and publishing
+                    industries for previewing layouts and visual mockups.</article>
+            </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+    </section>
+
+    <section class="awesome2">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                    <div class="awesome2-left py-5">
+                        <h1 class="text-white">What our clients say about our awesome solutions
+                        </h1>
+                        <p class="text-white">To take a trivial example, which of us ever undertakes laborious
+                            physical exercise, except to obtain some advantage from it who do not know.</p>
+                        <p class="text-white">Lorem ipsum is placeholder text commonly used in the graphic,
+                            print, and publishing .</p>
+                        <p class="text-white">Lorem ipsum is placeholder previewing layouts and visual mockups.
+                        </p>
+                        <p class="text-white">Lorem ipsum is placeholder text commonly used in the graphic,
+                            print, and publishing industries for previewing layouts and visual mockups.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                    <div class="awesome2-right py-5">
+                        <img src="./assets/images/awesome2/awsome2.svg" alt="awsome2" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-section container py-5">
+        <h6 class="text-">PROJECTS</h6>
+        <div class="view-all-project d-flex py-3 justify-content-between align-items-start">
+            <h2 class="fs-6 text-white">I bring results. <br>My clients are proof.</h2>
+            <button class="btn btn-dark ms-3 view-all-text rounded-0">View all projects</button>
+        </div>
+
+        <div class="swiper proyektlerinSwiperi">
+
+
+            <div class="projects swiper-wrapper">
+                <div class="project swiper-slide">
+                    <img src="./assets/images/API/project.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">BRANDING</h5>
+                        <h2 class="text-dark">Soulful Rebrand</h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+                <div class="project  swiper-slide">
+                    <img src="./assets/images/API/project2.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">PRODUCT DESIGN</h5>
+                        <h2 class="text-dark">Datadash Product </h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+
+                <div class="project swiper-slide">
+                    <img src="./assets/images/API/project.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">WEB DESIGN</h5>
+                        <h2 class="text-dark">Maize Website Design</h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+                <div class="project swiper-slide">
+                    <img src="./assets/images/API/project.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">BRANDING</h5>
+                        <h2 class="text-dark">Soulful Rebrand</h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+                <div class="project  swiper-slide">
+                    <img src="./assets/images/API/project2.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">PRODUCT DESIGN</h5>
+                        <h2 class="text-dark">Datadash Product </h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+
+                <div class="project swiper-slide">
+                    <img src="./assets/images/API/project.svg" class="card-img-top" alt="AZALIN SAYI">
+                    <div class="card-body">
+                        <h5 class="card-title py-3">WEB DESIGN</h5>
+                        <h2 class="text-dark">Maize Website Design</h2>
+                        <a href="#" class="text-decoration-none text-white">View project</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="project-buttons d-flex justify-content-end">
+
+                <button class="left" <svg width="10" height="15" viewBox="0 0 10 15" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_1_637)">
+                        <path
+                            d="M3.53487 7.34308L9.72237 13.0546L7.95487 14.6861L-0.00012207 7.34308L7.95487 0L9.72237 1.63154L3.53487 7.34308Z"
+                            fill="black" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_1_637">
+                            <rect width="10" height="15" fill="white" />
+                        </clipPath>
+                    </defs>
+                    </svg>
+
+                    >
+                </button>
+
+                <button class="right" <svg width="10" height="15" viewBox="0 0 10 15" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6.1875 7.34308L0 1.63154L1.7675 0L9.7225 7.34308L1.7675 14.6862L0 13.0546L6.1875 7.34308Z"
+                        fill="black" />
+                    </svg>
+
+
+                    >
+
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="blogs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 pt-5 col-md-5">
+                    <div class="blog-left-side py-5">
+                        <h6 class="text-warning text-uppercase">Blogs</h6>
+                        <h1 class="text-white py-3">Latest Blogs</h1>
+                        <a href="" class="text-white text-decoration-none">View all <img
+                                src="./assets/images/API/ox.svg" alt=""></a>
+                    </div>
+                </div>
+
+
+                <div class="col-12 col-md-7">
+                    <div class="blog-right-side py-5">
+
+                        <!-- BU HISSEYE BLOQLAR JS-DEN GELECEK -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="faq-section text-white p-5">
+    <h6 class="text-center text-warning">FAQ</h6>
+    <h2 class="text-center mt-2 mb-5">Frequently asked questions</h2>
+  <div class="row">
+    <div class="col-12 col-md-6">
+<div class="accordion-left">
+    <div class="ac">
+        <h2 class="ac-header">
+          <button type="button" class="ac-trigger">What type of projects do you take on?</button>
+        </h2>
+        <div class="ac-panel">
+          <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+      <div class="ac">
+        <h2 class="ac-header">
+          <button type="button" class="ac-trigger">What is your hourly rate?</button>
+        </h2>
+        <div class="ac-panel">
+          <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+      <div class="ac">
+        <h2 class="ac-header">
+          <button type="button" class="ac-trigger">What time-zone do you work in?</button>
+        </h2>
+        <div class="ac-panel">
+          <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+            
+</div>
+    </div>
+
+    <div class="col-12 col-md-6">
+        <div class="accordion-right">
+            <div class="ac">
+                <h2 class="ac-header">
+                  <button type="button" class="ac-trigger">What type of projects do you take on?</button>
+                </h2>
+                <div class="ac-panel">
+                  <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+              </div>
+              <div class="ac">
+                <h2 class="ac-header">
+                  <button type="button" class="ac-trigger">What is your hourly rate?</button>
+                </h2>
+                <div class="ac-panel">
+                  <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+              </div>
+              <div class="ac">
+                <h2 class="ac-header">
+                  <button type="button" class="ac-trigger">What time-zone do you work in?</button>
+                </h2>
+                <div class="ac-panel">
+                  <p class="ac-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+              </div>
+        </div>
+        
+    </div>
+  </div>
+</section>
+
+    <footer>
+        <footer class="text-white py-5 px-lg-5">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="footerin-sol-terefi">
+                        <img src="./assets/images/footer/footerlogo.svg" alt="">
+                        <p class="my-3">Lorem ipsum is placeholder text commonly used in the graphic, print, and layouts
+                            and visual
+                            mockups.</p>
+
+                        <nav class="footer-nav d-flex flex-column gap-3">
+                            <a href="mailto:admission@anvarkhalid.com">
+                                <img src="./assets/images/footer/mail.svg" alt="" class="me-3">
+                                Company@gmail.com</a>
+                            <a href="tel:+994507928518">
+                                <img src="./assets/images/footer/phone.svg" alt="" class="me-3">
+                                Phone: (064) 332-1233</a>
+                            <address>
+                                <img src="././assets/images/footer/location.svg" alt="" class="me-3">
+                                450 Wall Street, USA, New York
+                            </address>
+                        </nav>
+                    </div>
+                </div>
+                <!-- Footerde ortadaki 2lik linkler olan hisse -->
+                <div class="col-12 col-md-6 col-lg-2">
+
+                    <div class="footerin-orta-hisse">
+                        <h4 class="mt-5 mt-md-0">INFORMATION</h4>
+                        <nav class="footer-nav">
+                            <a href="#">About Us</a>
+                            <a href="#">Blog</a>
+                            <a href="#">All Products</a>
+                            <a href="#">Services</a>
+                            <a href="#">Contact Us</a>
+                        </nav>
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-2">
+
+                    <div class="footerin-orta-hisse">
+                        <h4 class="mt-5 mt-md-0">INFORMATION</h4>
+                        <nav class="footer-nav">
+                            <a href="#">Instagram Profile</a>
+                            <a href="#">Blog</a>
+                            <a href="#">All Products</a>
+                            <a href="#">Services</a>
+                            <a href="#">Contact Us</a>
+                        </nav>
+                    </div>
+
+                </div>
+                <div class="col-12 col-md-6 col-lg-2">
+
+                    <div class="footerin-orta-hisse">
+                        <h4 class="mt-5 mt-md-0">INFORMATION</h4>
+                        <nav class="footer-nav">
+                            <a href="#">About Us</a>
+                            <a href="#">Blog</a>
+                            <a href="#">All Products</a>
+                            <a href="#">Services</a>
+                            <a href="#">Contact Us</a>
+                        </nav>
+                    </div>
+
+                </div>
+                <!-- Footerde ortadaki 2lik linkler olan hisse -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="footerin-sag-terefi ">
+                        <h4 class="mt-5 mt-md-0">ABOUT THE STORE</h4>
+                        <article class="my-3">Lorem ipsum is placeholder text commonly used in the graphic, print, and
+                            layouts and visual mockups.</article>
+                        <a href="#" class="nav-link my-3">www.company.com</a>
+                        <div class="social-icons d-flex gap-3">
+                            <a href="https://www.facebook.com" target="_blank" class="nav-link">
+                                <img src="./assets/images/footer/facebook.svg" alt="">
+                            </a>
+                            <a href="#" class="nav-link">
+                                <img src="./assets/images/footer/instagram.svg" alt="">
+                            </a>
+                            <a href="#" class="nav-link">
+                                <img src="./assets/images/footer/twitter.svg" alt="">
+                            </a>
+                            <a href="#" class="nav-link">
+                                <img src="./assets/images/footer/linkedin.svg" alt="">
+                            </a>
+                            <a href="#" class="nav-link">
+                                <img src="./assets/images/footer/youtube.svg" alt="">
+                            </a>
+                        </div>
+
+                        <!-- bura language hissesidir -->
+
+                        <select
+                            class="bg-transparent border-none shadow-none outline-none selectin-arxa-rengi text-white border-0 rounded-0 p-2 mt-4">
+                            <option value="en" class="bg-dark text-white">English</option>
+                            <option value="az" class="bg-dark text-white">Azerbaijani</option>
+                            <option value="ru" class="bg-dark text-white">Russian</option>
+                    </div>
+                </div>
+
+
+            </div>
+           
+    
+          
+
+        </footer>
+      
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="https://unpkg.com/accordion-js@3.4.1/dist/accordion.min.js"></script>
+        <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
